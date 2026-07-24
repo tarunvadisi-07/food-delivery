@@ -11,7 +11,8 @@ const app = express();
 const PORT = process.env.PORT || 4000; 
 
 // Connect to MongoDB
-connectToMongoDB()
+
+await connectToMongoDB()
 
 // MIDDLEWARES
 app.use(cors());

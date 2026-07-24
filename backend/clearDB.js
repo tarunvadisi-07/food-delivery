@@ -1,10 +1,12 @@
 import mongoose from "mongoose";
+import "dotenv/config";
+import mongoose from "mongoose";
 import 'dotenv/config';
 import ordermodel from "./models/ordermodel.js";
 import foodmodel from "./models/foodmodel.js"; 
 
 // Connect to MongoDB
-mongoose.connect(process.env.MONGODB ?? "mongodb://localhost:27017/food_delivery")
+mongoose.connect(process.env.MONGO_URI ?? "mongodb://localhost:27017/food_delivery")
 .then(async () => {
   console.log("✅ Connected to MongoDB");
 
