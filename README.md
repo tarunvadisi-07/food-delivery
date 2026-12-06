@@ -58,7 +58,7 @@ Food-Delivery/
 ├── backend/
 │   ├── config/
 │   ├── controllers/
-│   ├── middleware/
+│   ├── middlewares/
 │   ├── models/
 │   ├── routes/
 │   ├── uploads/
@@ -74,7 +74,7 @@ Food-Delivery/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/tarunvadisi-07/food-delivery.git
 ```
 
 ### Backend
@@ -82,7 +82,7 @@ git clone https://github.com/your-username/your-repository.git
 ```bash
 cd backend
 npm install
-npm start
+npm run server
 ```
 
 ### Frontend
@@ -114,16 +114,7 @@ This project uses **Stripe** for secure online payments.
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots of:
-
-- Home Page
-- Food Menu
-- Cart
-- Checkout
-- Orders Page
-- Admin Dashboard
 
 ---
 
