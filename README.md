@@ -142,6 +142,6 @@ Add screenshots of:
 
 ## 👨‍💻 Author
 
-**Sagar**
+**Tarun**
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
