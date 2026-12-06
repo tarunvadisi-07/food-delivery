@@ -112,11 +112,7 @@ STRIPE_SECRET_KEY=your_stripe_secret_key
 
 This project uses **Stripe** for secure online payments.
 
----
 
-
-
----
 
 ## 🌟 Future Improvements
 
